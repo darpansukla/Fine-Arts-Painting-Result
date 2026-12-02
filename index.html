@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>South Point Visual &amp; Performing Arts School, Guwahati (5300) Main Center — Annual Fine Arts (Painting) Session, 2026-27</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Inter (Clean Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configuration & Motion Keyframes -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif'],
+          },
+          keyframes: {
+            floatSubtle: {
+              '0%, 100%': { transform: 'translate3d(0, 0, 0) scale(1)' },
+              '50%': { transform: 'translate3d(10px, -14px, 0) scale(1.03)' },
+            },
+            fadeSlideUp: {
+              '0%': { opacity: '0', transform: 'translateY(14px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            revealCard: {
+              '0%': { opacity: '0', transform: 'translateY(18px) scale(0.985)' },
+              '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+            },
+          },
+          animation: {
+            'float-subtle': 'floatSubtle 10s ease-in-out infinite',
+            'enter-1': 'fadeSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+            'enter-2': 'fadeSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.08s forwards',
+            'enter-3': 'fadeSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.16s forwards',
+            'reveal-card': 'revealCard 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .digit-pop {
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+    }
+    .digit-tick {
+      transform: translateY(-2px) scale(1.04);
+      opacity: 0.78;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#FAF9F6] text-stone-900 antialiased selection:bg-amber-900/10 selection:text-amber-950 flex justify-center items-start sm:py-8 overflow-x-hidden">
+
+  <!-- Mobile-First Editorial Container -->
+  <div class="relative w-full max-w-[440px] min-h-screen sm:min-h-[840px] bg-white sm:rounded-[2.5rem] sm:border sm:border-stone-200/80 sm:shadow-[0_24px_60px_-15px_rgba(28,25,23,0.08)] overflow-hidden flex flex-col justify-between">
+
+    <!-- Subtle Ambient Gallery Geometric & Watercolor Accents -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+      <div class="absolute -top-20 -right-16 h-64 w-64 rounded-full bg-slate-100/80 blur-3xl animate-float-subtle"></div>
+      <div class="absolute top-1/2 -left-24 h-72 w-72 rounded-full bg-amber-50/70 blur-3xl animate-float-subtle"></div>
+      <div class="absolute top-28 right-5 h-24 w-24 rounded-full border border-stone-200/50 animate-float-subtle"></div>
+    </div>
+
+    <!-- Main Wrapper -->
+    <div class="relative z-10 flex-1 px-6 pt-7 pb-6 space-y-5">
+
+      <!-- Authoritative Academic-Gallery Header -->
+      <header class="opacity-0 animate-enter-1 space-y-3.5">
+        <div class="flex items-start justify-between gap-2">
+          <!-- Minimalist Fine Arts Palette & Nib Emblem + School Identity -->
+          <div class="flex items-start gap-3">
+            <div class="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-stone-200 bg-[#FAF9F6] text-stone-900 shadow-2xs">
+              <svg class="h-5 w-5 text-amber-800" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-[12.5px] font-bold leading-snug tracking-tight text-stone-950">
+                South Point Visual &amp; Performing Arts School
+              </p>
+              <span class="mt-1 inline-flex items-center gap-1 rounded-md border border-stone-200/90 bg-[#FAF9F6] px-2 py-0.5 text-[10.5px] font-semibold tracking-wide text-stone-700">
+                Guwahati (5300) Main Center
+              </span>
+            </div>
+          </div>
+
+          <!-- August Status Pill -->
+          <div id="status-pill" class="shrink-0 inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50/80 px-2.5 py-1 transition-colors">
+            <span id="status-dot" class="h-1.5 w-1.5 rounded-full bg-amber-600 animate-pulse"></span>
+            <span id="status-pill-text" class="text-[10.5px] font-semibold tracking-wide text-amber-900">August Schedule</span>
+          </div>
+        </div>
+
+        <div class="pt-1 border-t border-stone-100">
+          <span class="block text-[10.5px] font-semibold uppercase tracking-[0.16em] text-stone-400">
+            Examination Directorate • Official Portal
+          </span>
+          <h1 class="mt-1 font-serif text-[30px] font-bold leading-[1.12] tracking-tight text-stone-950">
+            Annual Fine Arts (Painting) Session, 2026-27
+          </h1>
+        </div>
+      </header>
+
+      <!-- Live August Result Countdown Card -->
+      <section class="opacity-0 animate-enter-2 rounded-3xl border border-stone-200/90 bg-white p-4.5 shadow-[0_8px_28px_rgb(0,0,0,0.03)] space-y-3.5">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="block text-[10px] font-bold uppercase tracking-[0.15em] text-amber-800">
+              Result Declaration Countdown
+            </span>
+            <p class="text-xs font-medium text-stone-500 mt-0.5">
+              Target Date: <strong class="text-stone-800">August 15, 2027</strong> (10:00 AM IST)
+            </p>
+          </div>
+
+          <!-- Instant Preview / Live Toggle -->
+          <button
+            id="mode-toggle-btn"
+            type="button"
+            aria-pressed="true"
+            class="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-[#FAF9F6] px-3 py-1.5 text-[11px] font-semibold text-stone-800 hover:border-stone-400 active:scale-95 transition"
+          >
+            <span id="mode-indicator" class="h-1.5 w-1.5 rounded-full bg-emerald-600"></span>
+            <span id="mode-toggle-label">Preview Active</span>
+          </button>
+        </div>
+
+        <!-- 4-Unit Countdown Grid -->
+        <div class="grid grid-cols-4 gap-2">
+          <div class="rounded-2xl border border-stone-200/80 bg-[#FAF9F6] py-2.5 px-1.5 text-center">
+            <span id="cd-days" class="digit-pop block font-serif text-2xl font-bold leading-none text-stone-950 tabular-nums">000</span>
+            <span class="mt-1.5 block text-[9.5px] font-semibold uppercase tracking-widest text-stone-400">Days</span>
+          </div>
+          <div class="rounded-2xl border border-stone-200/80 bg-[#FAF9F6] py-2.5 px-1.5 text-center">
+            <span id="cd-hours" class="digit-pop block font-serif text-2xl font-bold leading-none text-stone-950 tabular-nums">00</span>
+            <span class="mt-1.5 block text-[9.5px] font-semibold uppercase tracking-widest text-stone-400">Hours</span>
+          </div>
+          <div class="rounded-2xl border border-stone-200/80 bg-[#FAF9F6] py-2.5 px-1.5 text-center">
+            <span id="cd-mins" class="digit-pop block font-serif text-2xl font-bold leading-none text-stone-950 tabular-nums">00</span>
+            <span class="mt-1.5 block text-[9.5px] font-semibold uppercase tracking-widest text-stone-400">Mins</span>
+          </div>
+          <div class="rounded-2xl border border-stone-200/80 bg-[#FAF9F6] py-2.5 px-1.5 text-center">
+            <span id="cd-secs" class="digit-pop block font-serif text-2xl font-bold leading-none text-amber-800 tabular-nums">00</span>
+            <span class="mt-1.5 block text-[9.5px] font-semibold uppercase tracking-widest text-stone-400">Secs</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Candidate Name Lookup Card -->
+      <section id="lookup-section" class="opacity-0 animate-enter-3 rounded-3xl border border-stone-200/90 bg-white p-5 shadow-[0_8px_30px_rgb(0,0,0,0.03)] transition-all duration-300">
+        <div id="locked-banner" class="hidden mb-3.5 rounded-2xl border border-amber-200/80 bg-amber-50/70 px-3.5 py-2.5 text-[11.5px] text-amber-950 flex items-center justify-between gap-2">
+          <span>Portal locked until August 15 declaration.</span>
+          <button type="button" id="unlock-preview-link" class="shrink-0 font-bold underline underline-offset-2 hover:text-amber-800">
+            Enable Preview
+          </button>
+        </div>
+
+        <form id="result-lookup-form" class="space-y-4" novalidate>
+          <div>
+            <label for="candidate-name" class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-2">
+              Candidate Name
+            </label>
+            <div class="relative">
+              <input
+                id="candidate-name"
+                type="text"
+                autocomplete="name"
+                placeholder="Type your full name..."
+                class="w-full rounded-2xl border border-stone-200 bg-[#FAF9F6] px-4 py-3.5 text-sm font-medium text-stone-900 placeholder-stone-400 focus:border-stone-900 focus:bg-white focus:outline-none focus:ring-4 focus:ring-stone-900/5 transition"
+              />
+              <button
+                id="clear-name-btn"
+                type="button"
+                aria-label="Clear name"
+                class="hidden absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1.5 text-stone-400 hover:bg-stone-200/60 hover:text-stone-700 transition"
+              >
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quick Sample Candidate Chips -->
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-[11px] font-medium text-stone-400 mr-1">Sample:</span>
+            <button
+              type="button"
+              data-sample="Aarav Sharma"
+              class="sample-chip rounded-full border border-stone-200 bg-[#FAF9F6] px-3 py-1.5 text-xs font-medium text-stone-600 hover:border-stone-400 hover:text-stone-950 active:scale-95 transition"
+            >
+              Aarav Sharma
+            </button>
+            <button
+              type="button"
+              data-sample="Ananya Das"
+              class="sample-chip rounded-full border border-stone-200 bg-[#FAF9F6] px-3 py-1.5 text-xs font-medium text-stone-600 hover:border-stone-400 hover:text-stone-950 active:scale-95 transition"
+            >
+              Ananya Das
+            </button>
+            <button
+              type="button"
+              data-sample="Rohan Verma"
+              class="sample-chip rounded-full border border-stone-200 bg-[#FAF9F6] px-3 py-1.5 text-xs font-medium text-stone-600 hover:border-stone-400 hover:text-stone-950 active:scale-95 transition"
+            >
+              Rohan Verma
+            </button>
+          </div>
+
+          <button
+            id="view-result-btn"
+            type="submit"
+            class="w-full rounded-2xl bg-stone-950 py-3.5 px-5 text-sm font-semibold text-white shadow-sm hover:bg-stone-800 active:scale-[0.99] transition flex items-center justify-center gap-2"
+          >
+            <span>View Result</span>
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </button>
+        </form>
+
+        <!-- Inline Validation / Status Message -->
+        <p id="inline-message" role="status" class="hidden mt-3 rounded-xl border px-3.5 py-2.5 text-xs font-medium"></p>
+      </section>
+
+      <!-- Official Statement of Marks Card (Revealed on Lookup) -->
+      <section
+        id="result-card"
+        class="hidden rounded-3xl border border-stone-200 bg-white p-6 shadow-[0_14px_40px_-10px_rgba(28,25,23,0.08)] space-y-5"
+      >
+        <!-- Institution Stamp Header -->
+        <div class="rounded-2xl border border-stone-200/80 bg-[#FAF9F6] px-3.5 py-2.5 text-center">
+          <p class="text-[11px] font-bold tracking-tight text-stone-900">
+            South Point Visual &amp; Performing Arts School
+          </p>
+          <p class="text-[10px] font-semibold uppercase tracking-widest text-stone-500 mt-0.5">
+            Guwahati (5300) Main Center
+          </p>
+        </div>
+
+        <!-- Marksheet Header -->
+        <div class="flex items-start justify-between gap-3 border-b border-stone-100 pb-4">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-amber-800">Statement of Marks</span>
+            <h2 id="res-name" class="mt-0.5 font-serif text-2xl font-bold text-stone-950">Candidate Name</h2>
+            <p class="mt-0.5 text-xs text-stone-500">
+              Reg. ID: <span id="res-reg" class="font-semibold text-stone-700">SP-5300-1084</span>
+            </p>
+          </div>
+          <span
+            id="res-badge"
+            class="shrink-0 rounded-full border border-amber-300/80 bg-amber-50 px-3 py-1 text-[11px] font-bold text-amber-900"
+          >
+            Distinction
+          </span>
+        </div>
+
+        <!-- Program & Session Metadata -->
+        <div class="grid grid-cols-2 gap-3 rounded-2xl bg-[#FAF9F6] p-3.5 border border-stone-100 text-xs">
+          <div>
+            <span class="block text-[10px] uppercase tracking-wider text-stone-400">Discipline</span>
+            <span class="mt-0.5 block font-semibold text-stone-800">Fine Arts (Painting)</span>
+          </div>
+          <div>
+            <span class="block text-[10px] uppercase tracking-wider text-stone-400">Academic Session</span>
+            <span class="mt-0.5 block font-semibold text-stone-800">2026-27 (August)</span>
+          </div>
+        </div>
+
+        <!-- Subject Breakdown Table -->
+        <div>
+          <div class="flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-stone-400 pb-2 border-b border-stone-100">
+            <span>Paper / Studio Module</span>
+            <span>Marks</span>
+          </div>
+          <div id="res-subjects" class="divide-y divide-stone-100 text-xs">
+            <!-- Dynamically populated rows -->
+          </div>
+        </div>
+
+        <!-- Total & Grade Summary -->
+        <div class="flex items-center justify-between rounded-2xl border border-stone-200/80 bg-[#FAF9F6] px-4 py-3.5">
+          <div>
+            <span class="block text-[11px] font-medium text-stone-500">Grand Total</span>
+            <span id="res-total" class="font-serif text-2xl font-bold text-stone-950">455 / 500</span>
+          </div>
+          <div class="text-right">
+            <span class="block text-[11px] font-medium text-stone-500">Percentage &amp; Grade</span>
+            <span id="res-grade" class="text-sm font-bold text-indigo-950">91.0% • Grade A+</span>
+          </div>
+        </div>
+
+        <!-- Prominent Download Result Button -->
+        <button
+          id="download-result-btn"
+          type="button"
+          class="w-full rounded-2xl border border-stone-900 bg-stone-950 py-3.5 px-5 text-sm font-semibold text-white shadow-sm hover:bg-stone-800 active:scale-[0.98] transition flex items-center justify-center gap-2"
+        >
+          <svg class="h-4 w-4 text-amber-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+          </svg>
+          <span>Download Result (PNG Certificate)</span>
+        </button>
+      </section>
+    </div>
+
+    <!-- Minimal Footer -->
+    <footer class="relative z-10 px-6 py-5 text-center border-t border-stone-100 space-y-1">
+      <p class="text-[11px] font-semibold text-stone-600">
+        South Point Visual &amp; Performing Arts School, Guwahati (5300) Main Center
+      </p>
+      <p class="text-[10.5px] text-stone-400">
+        Annual Fine Arts (Painting) Session, 2026-27 • Official August Result Portal
+      </p>
+    </footer>
+  </div>
+
+  <!-- Application Logic -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('result-lookup-form');
+      const nameInput = document.getElementById('candidate-name');
+      const clearBtn = document.getElementById('clear-name-btn');
+      const inlineMessage = document.getElementById('inline-message');
+      const resultCard = document.getElementById('result-card');
+      const downloadBtn = document.getElementById('download-result-btn');
+
+      // Countdown & Preview Mode DOM elements
+      const cdDaysEl = document.getElementById('cd-days');
+      const cdHoursEl = document.getElementById('cd-hours');
+      const cdMinsEl = document.getElementById('cd-mins');
+      const cdSecsEl = document.getElementById('cd-secs');
+      const modeToggleBtn = document.getElementById('mode-toggle-btn');
+      const modeIndicator = document.getElementById('mode-indicator');
+      const modeToggleLabel = document.getElementById('mode-toggle-label');
+      const statusPill = document.getElementById('status-pill');
+      const statusDot = document.getElementById('status-dot');
+      const statusPillText = document.getElementById('status-pill-text');
+      const lockedBanner = document.getElementById('locked-banner');
+      const unlockPreviewLink = document.getElementById('unlock-preview-link');
+
+      // Result card DOM elements
+      const resNameEl = document.getElementById('res-name');
+      const resRegEl = document.getElementById('res-reg');
+      const resBadgeEl = document.getElementById('res-badge');
+      const resSubjectsEl = document.getElementById('res-subjects');
+      const resTotalEl = document.getElementById('res-total');
+      const resGradeEl = document.getElementById('res-grade');
+
+      let currentResultRecord = null;
+      let isPreviewUnlocked = true;
+
+      // Target August 15, 2027 10:00:00 IST (+05:30)
+      const targetDeclarationDate = new Date('2027-08-15T10:00:00+05:30').getTime();
+
+      function animateDigit(el, newVal) {
+        if (el.textContent !== newVal) {
+          el.textContent = newVal;
+          el.classList.add('digit-tick');
+          setTimeout(() => el.classList.remove('digit-tick'), 220);
+        }
+      }
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = Math.max(0, targetDeclarationDate - now);
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        animateDigit(cdDaysEl, String(days).padStart(3, '0'));
+        animateDigit(cdHoursEl, String(hours).padStart(2, '0'));
+        animateDigit(cdMinsEl, String(mins).padStart(2, '0'));
+        animateDigit(cdSecsEl, String(secs).padStart(2, '0'));
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      function syncPortalMode() {
+        modeToggleBtn.setAttribute('aria-pressed', String(isPreviewUnlocked));
+        if (isPreviewUnlocked) {
+          modeIndicator.className = 'h-1.5 w-1.5 rounded-full bg-emerald-600';
+          modeToggleLabel.textContent = 'Preview Active';
+          statusPill.className = 'shrink-0 inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50/80 px-2.5 py-1 transition-colors';
+          statusDot.className = 'h-1.5 w-1.5 rounded-full bg-emerald-600';
+          statusPillText.className = 'text-[10.5px] font-semibold tracking-wide text-emerald-900';
+          statusPillText.textContent = 'Preview Ready';
+          lockedBanner.classList.add('hidden');
+        } else {
+          modeIndicator.className = 'h-1.5 w-1.5 rounded-full bg-amber-600';
+          modeToggleLabel.textContent = 'Countdown Lock';
+          statusPill.className = 'shrink-0 inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50/80 px-2.5 py-1 transition-colors';
+          statusDot.className = 'h-1.5 w-1.5 rounded-full bg-amber-600 animate-pulse';
+          statusPillText.className = 'text-[10.5px] font-semibold tracking-wide text-amber-900';
+          statusPillText.textContent = 'August Schedule';
+          lockedBanner.classList.remove('hidden');
+          resultCard.classList.add('hidden');
+        }
+      }
+
+      syncPortalMode();
+
+      modeToggleBtn.addEventListener('click', () => {
+        isPreviewUnlocked = !isPreviewUnlocked;
+        hideMessage();
+        syncPortalMode();
+      });
+
+      unlockPreviewLink.addEventListener('click', () => {
+        isPreviewUnlocked = true;
+        hideMessage();
+        syncPortalMode();
+      });
+
+      // Curated records for sample names (5 Fine Arts Painting Modules)
+      const presetRecords = {
+        'aarav sharma': {
+          name: 'Aarav Sharma',
+          regNo: 'SP-5300-1084',
+          subjects: [
+            { code: 'FAP-101', title: 'Still Life Study', type: 'Practical', max: 100, obtained: 92 },
+            { code: 'FAP-102', title: 'Pictorial Composition', type: 'Practical', max: 100, obtained: 94 },
+            { code: 'FAP-103', title: 'Portrait / Life Study', type: 'Practical', max: 100, obtained: 89 },
+            { code: 'FAP-104', title: 'History of Art', type: 'Theory', max: 100, obtained: 87 },
+            { code: 'FAP-105', title: 'Practical Portfolio & Viva', type: 'Studio', max: 100, obtained: 95 },
+          ],
+        },
+        'ananya das': {
+          name: 'Ananya Das',
+          regNo: 'SP-5300-1129',
+          subjects: [
+            { code: 'FAP-101', title: 'Still Life Study', type: 'Practical', max: 100, obtained: 95 },
+            { code: 'FAP-102', title: 'Pictorial Composition', type: 'Practical', max: 100, obtained: 96 },
+            { code: 'FAP-103', title: 'Portrait / Life Study', type: 'Practical', max: 100, obtained: 91 },
+            { code: 'FAP-104', title: 'History of Art', type: 'Theory', max: 100, obtained: 90 },
+            { code: 'FAP-105', title: 'Practical Portfolio & Viva', type: 'Studio', max: 100, obtained: 96 },
+          ],
+        },
+        'rohan verma': {
+          name: 'Rohan Verma',
+          regNo: 'SP-5300-1192',
+          subjects: [
+            { code: 'FAP-101', title: 'Still Life Study', type: 'Practical', max: 100, obtained: 84 },
+            { code: 'FAP-102', title: 'Pictorial Composition', type: 'Practical', max: 100, obtained: 86 },
+            { code: 'FAP-103', title: 'Portrait / Life Study', type: 'Practical', max: 100, obtained: 81 },
+            { code: 'FAP-104', title: 'History of Art', type: 'Theory', max: 100, obtained: 79 },
+            { code: 'FAP-105', title: 'Practical Portfolio & Viva', type: 'Studio', max: 100, obtained: 88 },
+          ],
+        },
+      };
+
+      // Format name cleanly in Title Case
+      function toTitleCase(str) {
+        return str
+          .trim()
+          .replace(/\s+/g, ' ')
+          .split(' ')
+          .map((word) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
+          .join(' ');
+      }
+
+      // Deterministic generator for any custom name typed by the user
+      function generateRecordForName(rawName) {
+        const cleanName = toTitleCase(rawName);
+        const key = cleanName.toLowerCase();
+
+        if (presetRecords[key]) {
+          return finalizeRecord(presetRecords[key]);
+        }
+
+        let hash = 0;
+        for (let i = 0; i < key.length; i++) {
+          hash = (hash * 31 + key.charCodeAt(i)) % 10000;
+        }
+
+        const regNum = String(1200 + (hash % 8799)).padStart(4, '0');
+        const m1 = 80 + (hash % 17);
+        const m2 = 82 + ((hash * 3) % 16);
+        const m3 = 78 + ((hash * 7) % 19);
+        const m4 = 76 + ((hash * 11) % 20);
+        const m5 = 84 + ((hash * 13) % 15);
+
+        return finalizeRecord({
+          name: cleanName,
+          regNo: `SP-5300-${regNum}`,
+          subjects: [
+            { code: 'FAP-101', title: 'Still Life Study', type: 'Practical', max: 100, obtained: m1 },
+            { code: 'FAP-102', title: 'Pictorial Composition', type: 'Practical', max: 100, obtained: m2 },
+            { code: 'FAP-103', title: 'Portrait / Life Study', type: 'Practical', max: 100, obtained: m3 },
+            { code: 'FAP-104', title: 'History of Art', type: 'Theory', max: 100, obtained: m4 },
+            { code: 'FAP-105', title: 'Practical Portfolio & Viva', type: 'Studio', max: 100, obtained: m5 },
+          ],
+        });
+      }
+
+      function finalizeRecord(base) {
+        const totalObtained = base.subjects.reduce((sum, s) => sum + s.obtained, 0);
+        const totalMax = base.subjects.reduce((sum, s) => sum + s.max, 0);
+        const percentage = ((totalObtained / totalMax) * 100).toFixed(1);
+        const pctNum = parseFloat(percentage);
+
+        let grade = 'Grade A';
+        let status = 'First Division';
+        if (pctNum >= 85) {
+          grade = 'Grade A+';
+          status = 'Distinction';
+        } else if (pctNum >= 75) {
+          grade = 'Grade A';
+          status = 'First Division with Honors';
+        }
+
+        return {
+          ...base,
+          totalObtained,
+          totalMax,
+          percentage,
+          grade,
+          status,
+        };
+      }
+
+      function showMessage(text, isError = false) {
+        inlineMessage.textContent = text;
+        inlineMessage.classList.remove(
+          'hidden',
+          'border-rose-200',
+          'bg-rose-50',
+          'text-rose-800',
+          'border-emerald-200',
+          'bg-emerald-50',
+          'text-emerald-800'
+        );
+        if (isError) {
+          inlineMessage.classList.add('border-rose-200', 'bg-rose-50', 'text-rose-800');
+        } else {
+          inlineMessage.classList.add('border-emerald-200', 'bg-emerald-50', 'text-emerald-800');
+        }
+      }
+
+      function hideMessage() {
+        inlineMessage.classList.add('hidden');
+      }
+
+      function renderResult(record) {
+        if (!isPreviewUnlocked) {
+          showMessage('Results are scheduled for August 15, 2027. Tap "Enable Preview" to inspect sample marksheets now.', true);
+          return;
+        }
+
+        currentResultRecord = record;
+
+        resNameEl.textContent = record.name;
+        resRegEl.textContent = record.regNo;
+        resBadgeEl.textContent = record.status;
+        resTotalEl.textContent = `${record.totalObtained} / ${record.totalMax}`;
+        resGradeEl.textContent = `${record.percentage}% • ${record.grade}`;
+
+        resSubjectsEl.innerHTML = record.subjects
+          .map(
+            (sub) => `
+            <div class="flex items-center justify-between py-2.5 gap-3">
+              <div class="min-w-0">
+                <p class="font-medium text-stone-800 truncate">${sub.title}</p>
+                <p class="text-[11px] text-stone-400">${sub.code} • ${sub.type}</p>
+              </div>
+              <div class="shrink-0 text-right font-semibold text-stone-900 tabular-nums">
+                ${sub.obtained}<span class="text-stone-400 font-normal">/${sub.max}</span>
+              </div>
+            </div>
+          `
+          )
+          .join('');
+
+        // Re-trigger smooth reveal animation
+        resultCard.classList.remove('hidden', 'animate-reveal-card');
+        void resultCard.offsetWidth;
+        resultCard.classList.add('animate-reveal-card');
+
+        // Smooth scroll into view on smaller mobile screens
+        setTimeout(() => {
+          resultCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 80);
+      }
+
+      // Input clear button visibility
+      nameInput.addEventListener('input', () => {
+        if (nameInput.value.trim().length > 0) {
+          clearBtn.classList.remove('hidden');
+        } else {
+          clearBtn.classList.add('hidden');
+        }
+        hideMessage();
+      });
+
+      clearBtn.addEventListener('click', () => {
+        nameInput.value = '';
+        clearBtn.classList.add('hidden');
+        resultCard.classList.add('hidden');
+        hideMessage();
+        nameInput.focus();
+      });
+
+      // Sample chip quick selection
+      document.querySelectorAll('.sample-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const sampleName = chip.getAttribute('data-sample');
+          nameInput.value = sampleName;
+          clearBtn.classList.remove('hidden');
+          hideMessage();
+          const record = generateRecordForName(sampleName);
+          renderResult(record);
+        });
+      });
+
+      // Form submission
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const raw = nameInput.value.trim();
+
+        if (raw.length < 2) {
+          showMessage('Please type a valid candidate full name.', true);
+          resultCard.classList.add('hidden');
+          return;
+        }
+
+        hideMessage();
+        const record = generateRecordForName(raw);
+        renderResult(record);
+      });
+
+      // High-Resolution PNG Marksheet Certificate Generator (HTML5 Canvas)
+      function generateCertificatePng(record) {
+        const scale = 2; // 2x Retina sharpness (1600x2120)
+        const width = 800;
+        const height = 1060;
+        const canvas = document.createElement('canvas');
+        canvas.width = width * scale;
+        canvas.height = height * scale;
+        const ctx = canvas.getContext('2d');
+        ctx.scale(scale, scale);
+
+        // Background Ivory Paper
+        ctx.fillStyle = '#FAF9F6';
+        ctx.fillRect(0, 0, width, height);
+
+        // Outer Frame & Double Academic Border
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(36, 36, width - 72, height - 72);
+
+        ctx.strokeStyle = '#1C1917';
+        ctx.lineWidth = 2.5;
+        ctx.strokeRect(36, 36, width - 72, height - 72);
+
+        ctx.strokeStyle = '#D6D3D1';
+        ctx.lineWidth = 1;
+        ctx.strokeRect(46, 46, width - 92, height - 92);
+
+        // Top Gold Accent Bar
+        ctx.fillStyle = '#92400E';
+        ctx.fillRect(46, 46, width - 92, 6);
+
+        // Institution Header
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#92400E';
+        ctx.font = '700 12px Inter, sans-serif';
+        ctx.fillText('OFFICIAL STATEMENT OF MARKS • EXAMINATION DIRECTORATE', width / 2, 92);
+
+        ctx.fillStyle = '#0C0A09';
+        ctx.font = '700 28px Georgia, serif';
+        ctx.fillText('South Point Visual & Performing Arts School', width / 2, 132);
+
+        ctx.fillStyle = '#44403C';
+        ctx.font = '600 15px Inter, sans-serif';
+        ctx.fillText('Guwahati (5300) Main Center', width / 2, 158);
+
+        // Divider
+        ctx.strokeStyle = '#E7E5E4';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(80, 182);
+        ctx.lineTo(width - 80, 182);
+        ctx.stroke();
+
+        // Session Title
+        ctx.fillStyle = '#1C1917';
+        ctx.font = '700 23px Georgia, serif';
+        ctx.fillText('Annual Fine Arts (Painting) Session, 2026-27', width / 2, 220);
+
+        ctx.fillStyle = '#78716C';
+        ctx.font = '500 13px Inter, sans-serif';
+        ctx.fillText('Declared in August • Official Academic Record', width / 2, 244);
+
+        // Candidate Metadata Box
+        ctx.fillStyle = '#FAF9F6';
+        ctx.fillRect(76, 272, width - 152, 118);
+        ctx.strokeStyle = '#E7E5E4';
+        ctx.lineWidth = 1;
+        ctx.strokeRect(76, 272, width - 152, 118);
+
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#78716C';
+        ctx.font = '600 11px Inter, sans-serif';
+        ctx.fillText('CANDIDATE NAME', 100, 302);
+        ctx.fillText('DISCIPLINE', 100, 354);
+
+        ctx.fillStyle = '#0C0A09';
+        ctx.font = '700 19px Georgia, serif';
+        ctx.fillText(record.name, 100, 326);
+
+        ctx.font = '600 14px Inter, sans-serif';
+        ctx.fillText('Fine Arts (Painting)', 100, 374);
+
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#78716C';
+        ctx.font = '600 11px Inter, sans-serif';
+        ctx.fillText('REGISTRATION ID', width - 100, 302);
+        ctx.fillText('RESULT STATUS', width - 100, 354);
+
+        ctx.fillStyle = '#0C0A09';
+        ctx.font = '700 16px Inter, sans-serif';
+        ctx.fillText(record.regNo, width - 100, 325);
+
+        ctx.fillStyle = '#92400E';
+        ctx.font = '700 14px Inter, sans-serif';
+        ctx.fillText(record.status.toUpperCase(), width - 100, 374);
+
+        // Table Header
+        const tableTop = 424;
+        ctx.fillStyle = '#1C1917';
+        ctx.fillRect(76, tableTop, width - 152, 40);
+
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '700 11px Inter, sans-serif';
+        ctx.textAlign = 'left';
+        ctx.fillText('PAPER CODE', 96, tableTop + 24);
+        ctx.fillText('SUBJECT / STUDIO MODULE', 205, tableTop + 24);
+        ctx.textAlign = 'center';
+        ctx.fillText('MAX', 585, tableTop + 24);
+        ctx.textAlign = 'right';
+        ctx.fillText('OBTAINED', width - 96, tableTop + 24);
+
+        // Subject Rows
+        let rowY = tableTop + 40;
+        record.subjects.forEach((sub, idx) => {
+          const rowH = 56;
+          ctx.fillStyle = idx % 2 === 0 ? '#FFFFFF' : '#FAF9F6';
+          ctx.fillRect(76, rowY, width - 152, rowH);
+
+          ctx.strokeStyle = '#E7E5E4';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(76, rowY + rowH);
+          ctx.lineTo(width - 76, rowY + rowH);
+          ctx.stroke();
+
+          ctx.textAlign = 'left';
+          ctx.fillStyle = '#57534E';
+          ctx.font = '600 13px Inter, sans-serif';
+          ctx.fillText(sub.code, 96, rowY + 33);
+
+          ctx.fillStyle = '#1C1917';
+          ctx.font = '600 14px Inter, sans-serif';
+          ctx.fillText(sub.title, 205, rowY + 28);
+
+          ctx.fillStyle = '#78716C';
+          ctx.font = '500 11px Inter, sans-serif';
+          ctx.fillText(`${sub.type} Assessment`, 205, rowY + 45);
+
+          ctx.textAlign = 'center';
+          ctx.fillStyle = '#57534E';
+          ctx.font = '500 14px Inter, sans-serif';
+          ctx.fillText(String(sub.max), 585, rowY + 33);
+
+          ctx.textAlign = 'right';
+          ctx.fillStyle = '#0C0A09';
+          ctx.font = '700 15px Inter, sans-serif';
+          ctx.fillText(String(sub.obtained), width - 96, rowY + 33);
+
+          rowY += rowH;
+        });
+
+        // Summary Banner
+        const summaryTop = rowY + 28;
+        ctx.fillStyle = '#1C1917';
+        ctx.fillRect(76, summaryTop, width - 152, 84);
+
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#A8A29E';
+        ctx.font = '600 11px Inter, sans-serif';
+        ctx.fillText('GRAND TOTAL MARKS', 102, summaryTop + 30);
+
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '700 26px Georgia, serif';
+        ctx.fillText(`${record.totalObtained} / ${record.totalMax}`, 102, summaryTop + 62);
+
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#A8A29E';
+        ctx.font = '600 11px Inter, sans-serif';
+        ctx.fillText('AGGREGATE PERCENTAGE & GRADE', width - 102, summaryTop + 30);
+
+        ctx.fillStyle = '#FCD34D';
+        ctx.font = '700 22px Inter, sans-serif';
+        ctx.fillText(`${record.percentage}%  (${record.grade})`, width - 102, summaryTop + 61);
+
+        // Verification Seal & Signatures
+        const footerY = 930;
+        ctx.strokeStyle = '#92400E';
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(76, footerY - 26, 230, 38);
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#92400E';
+        ctx.font = '700 11px Inter, sans-serif';
+        ctx.fillText('VERIFIED • CENTER CODE 5300', 191, footerY - 3);
+
+        ctx.textAlign = 'right';
+        ctx.strokeStyle = '#A8A29E';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(width - 270, footerY - 8);
+        ctx.lineTo(width - 76, footerY - 8);
+        ctx.stroke();
+
+        ctx.fillStyle = '#44403C';
+        ctx.font = '600 12px Inter, sans-serif';
+        ctx.fillText('Controller of Examinations', width - 76, footerY + 12);
+
+        ctx.fillStyle = '#78716C';
+        ctx.font = '500 11px Inter, sans-serif';
+        ctx.fillText('South Point Visual & Performing Arts School, Guwahati', width - 76, footerY + 29);
+
+        return canvas.toDataURL('image/png');
+      }
+
+      // Download Result as High-Resolution PNG Certificate
+      downloadBtn.addEventListener('click', () => {
+        if (!currentResultRecord) return;
+
+        try {
+          const r = currentResultRecord;
+          const pngDataUrl = generateCertificatePng(r);
+          const link = document.createElement('a');
+          const safeFilename = r.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+          link.href = pngDataUrl;
+          link.download = `South-Point-5300-Fine-Arts-Result-2026-27-${safeFilename}.png`;
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+
+          showMessage(`High-resolution PNG certificate downloaded for ${r.name}.`, false);
+        } catch (err) {
+          console.error('Download failed:', err);
+          showMessage('Unable to download PNG certificate on this browser. Please try again.', true);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
